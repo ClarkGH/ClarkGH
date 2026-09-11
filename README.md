@@ -1,4 +1,4 @@
-😎 An experienced Frontend Dev and Software Architect with a love for compositional componentization.
+😎 An experienced Frontend Dev and Software Architect.
 
 :accessibility: Believes in accessibility, that means semantic HTML first, then ARIA standards for edge-cases.
 
